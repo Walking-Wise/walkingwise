@@ -177,7 +177,7 @@ const Footer = () => {
         ">
         
         <p className={`${robotoop.className} text-[#303030] text-base text-center md:text-left `}>
-          ©2025 Walking Wise. All Rights Reserved.
+          ©2027 Walking Wise. All Rights Reserved.
         </p>
         
         </div>
