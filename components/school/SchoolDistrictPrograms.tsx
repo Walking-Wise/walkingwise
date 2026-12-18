@@ -91,7 +91,7 @@ const cardDataTop = [
       " ",
       "9th GRADE - Predators",
       "#9 Human Traffickers",
-      "#10 Femail and Peer Recruiters",
+      "#10 Female and Peer Recruiters",
       " ",
       "10th GRADE - Hidden Exploitation",
       "#11 Family Secret",
