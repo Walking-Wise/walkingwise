@@ -345,8 +345,6 @@ const SchoolDistrictPrograms = () => {
         
        </div></div> 
 
-
-
 <div className="bg-white text-[#303030] flex flex-col lg:flex-row gap-10  pt-7 md:pt-15 pb-3 md:pb-16 pl-[7vw] pr-[7vw] ">
 	<div className="flex-1">
 		<div className="grid grid-cols-1 md:grid-cols-12 lg:grid-cols-12 gap-5  items-start">
@@ -413,31 +411,32 @@ const SchoolDistrictPrograms = () => {
 
 		<ul className="space-y-2 text-sm lg:text-md">
 
-		<li><h1 id="5-YEAR TEACHING TRACK" className="text-3xl sm:text-4xl md:text-6xl " style="padding-left:3vw !important;padding-top:1vh">5-YEAR TEACHING TRACK</h1></li>
-		<li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">Student Instruction: ~8 Hours</li>
+		<li><h1 id="5-YEAR TEACHING TRACK" className="text-3xl sm:text-4xl md:text-6xl " style="{blackpaddingtop}">5-YEAR TEACHING TRACK</h1></li>
+		<li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">Student Instruction: 8-10 Hours</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="line-short">&nbsp;</li><h1 className="text-2xl sm:text-2xl md:text-2xl text-bold " style="color:#68d2df;padding-left:3vw !important">PARENTS &amp; STAFF</h1><li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#1 Myths &amp; Reality</li>
+	   <li className="line-short">&nbsp;</li><h1 className="text-2xl sm:text-2xl md:text-2xl text-bold " style="{bluetext}">PARENTS &amp; STAFF</h1>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#1 Myths &amp; Reality</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style="color:#68d2df;padding-left:3vw !important">6th GRADE - Grooming</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#2 Trustworthy vs. Unsafe Adults</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#3 Grooming Process</li>
+	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style="{bluetext}">6th GRADE - Grooming</li>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#2 Trustworthy vs. Unsafe Adults</li>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#3 Grooming Process</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style="color:#68d2df;padding-left:3vw !important">7th GRADE - Online Risks</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#4 Pornography &amp; Exploitation</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#5 Sextortion Scheme</li>
+	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style="{bluetext}">7th GRADE - Online Risks</li>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#4 Pornography &amp; Exploitation</li>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#5 Sextortion Scheme</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style="color:#68d2df;padding-left:3vw !important">8th GRADE - Vulnerability</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#6 Male Victims</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#7 Runaways as Targets</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#8 Rural Risks</li>
+	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style="{bluetext}">8th GRADE - Vulnerability</li>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#6 Male Victims</li>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#7 Runaways as Targets</li>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#8 Rural Risks</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style="color:#68d2df;padding-left:3vw !important">9th GRADE - Predators</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#9 Human Traffickers</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#10 Femail and Peer Recruiters</li>
+	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style="{bluetext}">9th GRADE - Predators</li>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#9 Human Traffickers</li>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#10 Femail and Peer Recruiters</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style="color:#68d2df;padding-left:3vw !important">10th GRADE - Hidden Exploitation</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#11 Family Secret</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style="padding-left:3vw !important">#12 Hidden Buyers</li>
+	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style="{bluetext}">10th GRADE - Hidden Exploitation</li>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#11 Family Secret</li>
+	   <li className="text-xl sm:text-2xl md:text-3xl" style="{blueboxstyle}">#12 Hidden Buyers</li>
 	   <li className="line-short">&nbsp;</li>
 	   <li className="line-short">
 
@@ -468,10 +467,6 @@ const SchoolDistrictPrograms = () => {
 </div>
 
 </div>
-
-
-
-
 
       
 
