@@ -355,7 +355,6 @@ const SchoolDistrictPrograms = () => {
 
 
 
-
 <div className="bg-white text-[#303030] flex flex-col lg:flex-row gap-10  pt-7 md:pt-15 pb-3 md:pb-16 pl-[7vw] pr-[7vw] ">
 	<div className="flex-1">
 		<div className="grid grid-cols-1 md:grid-cols-12 lg:grid-cols-12 gap-5  items-start">
@@ -382,9 +381,12 @@ const SchoolDistrictPrograms = () => {
 	   <li className="line-short">&nbsp;</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl">The curriculum consists of 12 lessons delivered through animated videos, classroom presentations, and guided discussions. Schools may teach the lessons during health classes, advisory periods, or as part of other safety or prevention initiatives.</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="line-short">&nbsp;</li><h1 className="text-2xl sm:text-3xl md:text-4xl text-[#303030]">Recommended Implementation</h1>
+	   <li className="line-short">&nbsp;</li>
+
 		</ul>
-		<ul className="list-disc pl-6 space-y-4">
+	   <h1 className="text-2xl sm:text-3xl md:text-4xl text-[#303030]">Recommended Implementation</h1>
+
+		<ul className="list-disc pl-6 space-y-4 mt-3">
 		<li className="text-xl sm:text-2xl md:text-3xl">Begin with staff and parent education to establish shared understanding and support. </li>
 		<li className="text-xl sm:text-2xl md:text-3xl">Reinforce learning annually from grades 6–10.</li>
 		<li className="text-xl sm:text-2xl md:text-3xl">Deliver 2–3 student lessons per year, up to 40 minutes per lesson.</li>
@@ -396,6 +398,7 @@ const SchoolDistrictPrograms = () => {
 		<button type="button" className="bg-[#9d1be3]
 		 cursor-pointer 
 		 text-white 
+		 mt-5 mb-8
 		 px-6 md:px-10 
 		 py-2 md:py-4 
 		 rounded-4xl 
@@ -406,7 +409,9 @@ const SchoolDistrictPrograms = () => {
 		 items-center
 		 justify-center
 		 roboto_8d2838e4-module__oXDxdq__className mx-auto">ENROLL Today!</button>
-	   </div></div>
+
+		</div>
+	</div>
 		
 	<div className="mt-10 flex flex-col relative 
 		grid 
@@ -457,6 +462,7 @@ const SchoolDistrictPrograms = () => {
 
 		<button type="button" className="bg-[#9d1be3]
 		 cursor-pointer 
+		 mt-5 mb-8
 		 text-white 
 		 px-6 md:px-10 py-2 md:py-4 
 		 rounded-4xl 
@@ -466,7 +472,9 @@ const SchoolDistrictPrograms = () => {
 		 flex
 		 items-center
 		 justify-center
-		 roboto_8d2838e4-module__oXDxdq__className mx-auto">Teaching Track</button>
+		 roboto_8d2838e4-module__oXDxdq__className mx-auto">Teaching Track</button></li>
+	
+	
 
 
 </div>
