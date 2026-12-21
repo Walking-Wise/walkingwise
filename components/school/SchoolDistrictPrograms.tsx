@@ -23,7 +23,7 @@ import Section from "../ui/Section/Section";
   const blackpadding = {
     paddingLeft: '3vw !important',
   };
-  const bluetext = { color: '#68d2df', paddingLeft: '3vw !important',font-family: Bebas Neue};
+  const bluetext = { color: '#68d2df', paddingLeft: '3vw !important',fontFamily: Bebas Neue};
   const centerbutton = { textAlign: 'center' as const };
 
 const cardDataTop = [
