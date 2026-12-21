@@ -384,7 +384,6 @@ const SchoolDistrictPrograms = () => {
 	   <li className="line-short">&nbsp;</li>
 	   <li className="line-short">&nbsp;</li><h1 className="text-2xl sm:text-3xl md:text-4xl text-[#303030]">Recommended Implementation</h1>
 		</ul>
-<br>
 		<ul className="list-disc pl-6 space-y-4">
 		<li className="text-xl sm:text-2xl md:text-3xl">Begin with staff and parent education to establish shared understanding and support. </li>
 		<li className="text-xl sm:text-2xl md:text-3xl">Reinforce learning annually from grades 6–10.</li>
@@ -393,7 +392,7 @@ const SchoolDistrictPrograms = () => {
 		
 
 		</ul>
-<br>
+
 		<button type="button" className="bg-[#9d1be3]
 		 cursor-pointer 
 		 text-white 
@@ -407,9 +406,7 @@ const SchoolDistrictPrograms = () => {
 		 items-center
 		 justify-center
 		 roboto_8d2838e4-module__oXDxdq__className mx-auto">ENROLL Today!</button>
-
-		</div>
-	</div>
+	   </div></div>
 		
 	<div className="mt-10 flex flex-col relative 
 		grid 
@@ -457,7 +454,7 @@ const SchoolDistrictPrograms = () => {
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#12 Hidden Buyers</li>
 	   <li className="line-short">&nbsp;</li>
 	  </ul>
-<br>
+
 		<button type="button" className="bg-[#9d1be3]
 		 cursor-pointer 
 		 text-white 
@@ -470,8 +467,6 @@ const SchoolDistrictPrograms = () => {
 		 items-center
 		 justify-center
 		 roboto_8d2838e4-module__oXDxdq__className mx-auto">Teaching Track</button>
-	<br>
-	<br>
 
 
 </div>
