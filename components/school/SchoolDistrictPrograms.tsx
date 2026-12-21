@@ -355,6 +355,11 @@ const SchoolDistrictPrograms = () => {
 
 
 
+
+
+
+
+
 <div className="bg-white text-[#303030] flex flex-col lg:flex-row gap-10  pt-7 md:pt-15 pb-3 md:pb-16 pl-[7vw] pr-[7vw] ">
 	<div className="flex-1">
 		<div className="grid grid-cols-1 md:grid-cols-12 lg:grid-cols-12 gap-5  items-start">
@@ -472,7 +477,7 @@ const SchoolDistrictPrograms = () => {
 		 flex
 		 items-center
 		 justify-center
-		 roboto_8d2838e4-module__oXDxdq__className mx-auto">Teaching Track</button></li>
+		 roboto_8d2838e4-module__oXDxdq__className mx-auto">Teaching Track</button>
 	
 	
 
