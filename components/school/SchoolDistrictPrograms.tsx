@@ -422,7 +422,7 @@ const SchoolDistrictPrograms = () => {
     grid 
     bg-[#303030]  text-white  
     col-start-1 md:col-start-7 lg:col-start-8
-    col-span-1 md:col-span-4  lg:col-span-3
+    col-span-1 md:col-span-5  lg:col-span-4
      ">
      <div className="flex-1 mt-4 mb-4  self-start">
 
