@@ -384,7 +384,7 @@ const SchoolDistrictPrograms = () => {
 	   <li className="line-short">&nbsp;</li>
 	   <li className="line-short">&nbsp;</li><h1 className="text-2xl sm:text-3xl md:text-4xl text-[#303030]">Recommended Implementation</h1>
 		</ul>
-
+<br>
 		<ul className="list-disc pl-6 space-y-4">
 		<li className="text-xl sm:text-2xl md:text-3xl">Begin with staff and parent education to establish shared understanding and support. </li>
 		<li className="text-xl sm:text-2xl md:text-3xl">Reinforce learning annually from grades 6–10.</li>
@@ -393,7 +393,7 @@ const SchoolDistrictPrograms = () => {
 		
 
 		</ul>
-
+<br>
 		<button type="button" className="bg-[#9d1be3]
 		 cursor-pointer 
 		 text-white 
@@ -425,32 +425,39 @@ const SchoolDistrictPrograms = () => {
 		<li><h1 id="5-YEAR TEACHING TRACK" className="text-3xl sm:text-4xl md:text-6xl " style={blackpaddingtop}>5-YEAR TEACHING TRACK</h1></li>
 		<li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>Student Instruction: 8-10 Hours</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="line-short">&nbsp;</li><h1 className="text-2xl sm:text-2xl md:text-2xl text-bold " style={bluetext}>PARENTS &amp; STAFF</h1>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#1 Myths &amp; Reality</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style={bluetext}>6th GRADE - Grooming</li>
+	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>PARENTS &amp; STAFF</li>
+	   		<li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#1 Myths &amp; Reality</li>
+	   		<li className="line-short">&nbsp;</li>
+	   
+	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>6th GRADE - Grooming</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#2 Trustworthy vs. Unsafe Adults</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#3 Grooming Process</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style={bluetext}>7th GRADE - Online Risks</li>
+	   
+	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>7th GRADE - Online Risks</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#4 Pornography &amp; Exploitation</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#5 Sextortion Scheme</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style={bluetext}>8th GRADE - Vulnerability</li>
+	   
+	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>8th GRADE - Vulnerability</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#6 Male Victims</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#7 Runaways as Targets</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#8 Rural Risks</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style={bluetext}>9th GRADE - Predators</li>
+	   
+	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>9th GRADE - Predators</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#9 Human Traffickers</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#10 Femail and Peer Recruiters</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style={bluetext}>10th GRADE - Hidden Exploitation</li>
+	   
+
+	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>10th GRADE - Hidden Exploitation</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#11 Family Secret</li>
 	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#12 Hidden Buyers</li>
 	   <li className="line-short">&nbsp;</li>
-	   <li className="line-short">
-
+	  </ul>
+<br>
 		<button type="button" className="bg-[#9d1be3]
 		 cursor-pointer 
 		 text-white 
@@ -463,10 +470,8 @@ const SchoolDistrictPrograms = () => {
 		 items-center
 		 justify-center
 		 roboto_8d2838e4-module__oXDxdq__className mx-auto">Teaching Track</button></li>
-		 <li className="line-short">&nbsp;</li>
-		 <li className="line-short">&nbsp;</li>
-
- </ul>
+	<br>
+	<br>
 
 
 </div>
@@ -478,9 +483,6 @@ const SchoolDistrictPrograms = () => {
 </div>
 
 </div>
-
-
-
 
 
 
