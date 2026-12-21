@@ -361,125 +361,125 @@ const SchoolDistrictPrograms = () => {
 
 
 <div className="bg-white text-[#303030] flex flex-col lg:flex-row gap-10  pt-7 md:pt-15 pb-3 md:pb-16 pl-[7vw] pr-[7vw] ">
-	<div className="flex-1">
-		<div className="grid grid-cols-1 md:grid-cols-12 lg:grid-cols-12 gap-5  items-start">
-			<div className="mt-10 flex flex-col relative 
+  <div className="flex-1">
+    <div className="grid grid-cols-1 md:grid-cols-12 lg:grid-cols-12 gap-5  items-start">
+      <div className="mt-10 flex flex-col relative 
 
-		grid 
-				bg-[#FFFFFF] text-[#303030]  
-				col-start-1 md:col-start-1  lg:col-start-1
-				col-span-1 md:col-span-6  lg:col-span-7  
-	   ">
+    grid 
+        bg-[#FFFFFF] text-[#303030]  
+        col-start-1 md:col-start-1  lg:col-start-1
+        col-span-1 md:col-span-6  lg:col-span-7  
+     ">
 
-	   <div className="flex-1 mt-4 mb-4  self-start">
+     <div className="flex-1 mt-4 mb-4  self-start">
 
-		<ul className="space-y-2 text-sm lg:text-md">
+    <ul className="space-y-2 text-sm lg:text-md">
 
-		<h1 className="text-3xl sm:text-4xl md:text-6xl text-[#303030]">Learning Journey</h1>
+    <h1 className="text-3xl sm:text-4xl md:text-6xl text-[#303030]">Learning Journey</h1>
 
-		<li className="line-short">&nbsp;</li>
-		<li className="text-xl sm:text-2xl md:text-3xl">Walking Wise prevention curriculum helps students understand the grooming process, vulnerability risks, and the predatory behavior of some adults and peers.</li>
-	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl">Rather than presenting all content at once, Walking Wise uses a developmental approach that introduces age-appropriate concepts over five years. </li>
-	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl">Students receive prevention education annually from grades 6–10, allowing schools to reinforce key safety concepts as students encounter new social, emotional, and digital challenges. </li>
-	   <li className="line-short">&nbsp;</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl">The curriculum consists of 12 lessons delivered through animated videos, classroom presentations, and guided discussions. Schools may teach the lessons during health classes, advisory periods, or as part of other safety or prevention initiatives.</li>
-	   <li className="line-short">&nbsp;</li>
-	   <li className="line-short">&nbsp;</li>
+    <li className="line-short">&nbsp;</li>
+    <li className="text-xl sm:text-2xl md:text-3xl">Walking Wise prevention curriculum helps students understand the grooming process, vulnerability risks, and the predatory behavior of some adults and peers.</li>
+     <li className="line-short">&nbsp;</li>
+     <li className="text-xl sm:text-2xl md:text-3xl">Rather than presenting all content at once, Walking Wise uses a developmental approach that introduces age-appropriate concepts over five years. </li>
+     <li className="line-short">&nbsp;</li>
+     <li className="text-xl sm:text-2xl md:text-3xl">Students receive prevention education annually from grades 6–10, allowing schools to reinforce key safety concepts as students encounter new social, emotional, and digital challenges. </li>
+     <li className="line-short">&nbsp;</li>
+     <li className="text-xl sm:text-2xl md:text-3xl">The curriculum consists of 12 lessons delivered through animated videos, classroom presentations, and guided discussions. Schools may teach the lessons during health classes, advisory periods, or as part of other safety or prevention initiatives.</li>
+     <li className="line-short">&nbsp;</li>
+     <li className="line-short">&nbsp;</li>
 
-		</ul>
-	   <h1 className="text-2xl sm:text-3xl md:text-4xl text-[#303030]">Recommended Implementation</h1>
+    </ul>
+     <h1 className="text-2xl sm:text-3xl md:text-4xl text-[#303030]">Recommended Implementation</h1>
 
-		<ul className="list-disc pl-6 space-y-4 mt-3">
-		<li className="text-xl sm:text-2xl md:text-3xl">Begin with staff and parent education to establish shared understanding and support. </li>
-		<li className="text-xl sm:text-2xl md:text-3xl">Reinforce learning annually from grades 6–10.</li>
-		<li className="text-xl sm:text-2xl md:text-3xl">Deliver 2–3 student lessons per year, up to 40 minutes per lesson.</li>
-		<li className="text-xl sm:text-2xl md:text-3xl">Adapt discussion depth and activities to meet student maturity levels and local school policies.</li>
-		
+    <ul className="list-disc pl-6 space-y-4 mt-3">
+    <li className="text-xl sm:text-2xl md:text-3xl">Begin with staff and parent education to establish shared understanding and support. </li>
+    <li className="text-xl sm:text-2xl md:text-3xl">Reinforce learning annually from grades 6–10.</li>
+    <li className="text-xl sm:text-2xl md:text-3xl">Deliver 2–3 student lessons per year, up to 40 minutes per lesson.</li>
+    <li className="text-xl sm:text-2xl md:text-3xl">Adapt discussion depth and activities to meet student maturity levels and local school policies.</li>
+    
 
-		</ul>
+    </ul>
 
-		<button type="button" className="bg-[#9d1be3]
-		 cursor-pointer 
-		 text-white 
-		 mt-5 mb-8
-		 px-6 md:px-10 
-		 py-2 md:py-4 
-		 rounded-4xl 
-		 transition-colors 
-		 md:text-lg 
-		 whitespace-nowrap 
-		 flex
-		 items-center
-		 justify-center
-		 roboto_8d2838e4-module__oXDxdq__className mx-auto">ENROLL Today!</button>
+    <button type="button" className="bg-[#9d1be3]
+     cursor-pointer 
+     text-white 
+     mt-5 mb-8
+     px-6 md:px-10 
+     py-2 md:py-4 
+     rounded-4xl 
+     transition-colors 
+     md:text-lg 
+     whitespace-nowrap 
+     flex
+     items-center
+     justify-center
+     roboto_8d2838e4-module__oXDxdq__className mx-auto">ENROLL Today!</button>
 
-		</div>
-	</div>
-		
-	<div className="mt-10 flex flex-col relative 
-		grid 
-		bg-[#303030]  text-white  
-		col-start-1 md:col-start-7 lg-col-start-8
-		col-span-1 md:col-span-4  lg-col-span-3
-	   ">
-	   <div className="flex-1 mt-4 mb-4  self-start">
+    </div>
+  </div>
+    
+  <div className="mt-10 flex flex-col relative 
+    grid 
+    bg-[#303030]  text-white  
+    col-start-1 md:col-start-7 lg:col-start-8
+    col-span-1 md:col-span-4  lg:col-span-3
+     ">
+     <div className="flex-1 mt-4 mb-4  self-start">
 
 
-		<ul className="space-y-2 text-sm lg:text-md">
+    <ul className="space-y-2 text-sm lg:text-md">
 
-		<li><h1 id="5-YEAR TEACHING TRACK" className="text-3xl sm:text-4xl md:text-6xl " style={blackpaddingtop}>5-YEAR TEACHING TRACK</h1></li>
-		<li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>Student Instruction: 8-10 Hours</li>
-	   <li className="line-short">&nbsp;</li>
-	   <li className="line-short">&nbsp;</li>
-	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>PARENTS &amp; STAFF</li>
-	   		<li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#1 Myths &amp; Reality</li>
-	   		<li className="line-short">&nbsp;</li>
-	   
-	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>6th GRADE - Grooming</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#2 Trustworthy vs. Unsafe Adults</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#3 Grooming Process</li>
-	   <li className="line-short">&nbsp;</li>
-	   
-	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>7th GRADE - Online Risks</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#4 Pornography &amp; Exploitation</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#5 Sextortion Scheme</li>
-	   <li className="line-short">&nbsp;</li>
-	   
-	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>8th GRADE - Vulnerability</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#6 Male Victims</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#7 Runaways as Targets</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#8 Rural Risks</li>
-	   <li className="line-short">&nbsp;</li>
-	   
-	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>9th GRADE - Predators</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#9 Human Traffickers</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#10 Femail and Peer Recruiters</li>
-	   <li className="line-short">&nbsp;</li>
-	   
+    <li><h1 id="5-YEAR TEACHING TRACK" className="text-3xl sm:text-4xl md:text-6xl " style={blackpaddingtop}>5-YEAR TEACHING TRACK</h1></li>
+    <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>Student Instruction: 8-10 Hours</li>
+     <li className="line-short">&nbsp;</li>
+     <li className="line-short">&nbsp;</li>
+     <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>PARENTS &amp; STAFF</li>
+        <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#1 Myths &amp; Reality</li>
+        <li className="line-short">&nbsp;</li>
+     
+     <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>6th GRADE - Grooming</li>
+     <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#2 Trustworthy vs. Unsafe Adults</li>
+     <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#3 Grooming Process</li>
+     <li className="line-short">&nbsp;</li>
+     
+     <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>7th GRADE - Online Risks</li>
+     <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#4 Pornography &amp; Exploitation</li>
+     <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#5 Sextortion Scheme</li>
+     <li className="line-short">&nbsp;</li>
+     
+     <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>8th GRADE - Vulnerability</li>
+     <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#6 Male Victims</li>
+     <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#7 Runaways as Targets</li>
+     <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#8 Rural Risks</li>
+     <li className="line-short">&nbsp;</li>
+     
+     <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>9th GRADE - Predators</li>
+     <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#9 Human Traffickers</li>
+     <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#10 Femail and Peer Recruiters</li>
+     <li className="line-short">&nbsp;</li>
+     
 
-	   <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>10th GRADE - Hidden Exploitation</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#11 Family Secret</li>
-	   <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#12 Hidden Buyers</li>
-	   <li className="line-short">&nbsp;</li>
-	  </ul>
+     <li className="text-2xl sm:text-3xl md:text-4xl" style={bluetext}>10th GRADE - Hidden Exploitation</li>
+     <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#11 Family Secret</li>
+     <li className="text-xl sm:text-2xl md:text-3xl" style={blueboxstyle}>#12 Hidden Buyers</li>
+     <li className="line-short">&nbsp;</li>
+    </ul>
 
-		<button type="button" className="bg-[#9d1be3]
-		 cursor-pointer 
-		 mt-5 mb-8
-		 text-white 
-		 px-6 md:px-10 py-2 md:py-4 
-		 rounded-4xl 
-		 transition-colors 
-		 md:text-lg 
-		 whitespace-nowrap 
-		 flex
-		 items-center
-		 justify-center
-		 roboto_8d2838e4-module__oXDxdq__className mx-auto">Teaching Track</button>
-	
-	
+    <button type="button" className="bg-[#9d1be3]
+     cursor-pointer 
+     mt-5 mb-8
+     text-white 
+     px-6 md:px-10 py-2 md:py-4 
+     rounded-4xl 
+     transition-colors 
+     md:text-lg 
+     whitespace-nowrap 
+     flex
+     items-center
+     justify-center
+     roboto_8d2838e4-module__oXDxdq__className mx-auto">Teaching Track</button>
+  
+  
 
 
 </div>
@@ -502,7 +502,7 @@ const SchoolDistrictPrograms = () => {
 
 
 
-		
+    
       
 
       {/* Safety Teams Section */}
