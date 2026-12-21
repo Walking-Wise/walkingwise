@@ -469,7 +469,7 @@ const SchoolDistrictPrograms = () => {
 		 flex
 		 items-center
 		 justify-center
-		 roboto_8d2838e4-module__oXDxdq__className mx-auto">Teaching Track</button></li>
+		 roboto_8d2838e4-module__oXDxdq__className mx-auto">Teaching Track</button>
 	<br>
 	<br>
 
