@@ -247,113 +247,11 @@ const SchoolDistrictPrograms = () => {
      {/* School Program Rollout is now Learning Journey*/}
       
 
-        
-<div
-
-        className="bg-white text-[#303030] flex flex-col lg:flex-row gap-10 
-        pt-7 md:pt-15 pb-3 md:pb-16 pl-[7vw] pr-[7vw]
-        "
-       
-      >
-
-      <div className="flex-1">
-      <div className="grid grid-cols-1 md:grid-cols-12 lg:grid-cols-12 gap-5  items-start">
-     {cardDataTop.map((card, idx) => (
-      <div
-       key={idx}
-       
-       className={`mt-10 flex flex-col relative 
-
-        grid 
-                ${
-                    card.bg === "black"
-                      ? "bg-[#FFFFFF] text-[#303030] "
-                      : "bg-[#303030]  text-white "
-                  } 
-                ${
-                    card.bg === "black"
-                      ? "col-start-1 md:col-start-1 "
-                      : "col-start-1 md:col-start-7"
-                  } 
-                ${
-                    card.bg === "black"
-                      ? "col-span-1 md:col-span-6 "
-                      : "col-span-1 md:col-span-5 "
-                  } 
-       `}
-      >
-       
-       
-       
-
-       
-       <div className="flex-1 mt-4 mb-4  self-start">
-        <ul className="space-y-2 text-sm lg:text-md" >
-         
-
-         {card.features.map((feature, i) => {
-          if  (feature.includes("TRACK"))
-           return <li><h1 id={card.title} className="text-3xl sm:text-4xl md:text-6xl " style={blackpaddingtop}>{feature}</h1></li>;
-          else if  (feature.includes("th GRADE"))
-           return <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style={bluetext} >{feature}</li>;
-          else if (feature.includes("#"))
-          return <li key={i} className="text-xl sm:text-2xl md:text-3xl" style={blackpadding}>{feature}</li>;
-          else if (feature.includes("Student "))
-          return <li key={i} className="text-xl sm:text-2xl md:text-3xl" style={blackpadding}>{feature}</li>;
-          else if  (feature.includes("PARENTS"))
-           return <li className="text-xl sm:text-2xl md:text-2xl text-bold italic" style={bluetext} >{feature}</li>;
-
-          else if  (feature.includes("Recommended Implementation"))
-           return <h2 className="text-xl sm:text-2xl md:text-2xl text-bold italic" >{feature}</h2>;
  
-          else if  (feature=== "HEADERL")
-           return <h1 className="text-3xl sm:text-4xl md:text-6xl text-[#303030]">Learning Journey</h1>;
-          
-          else if (feature === "BUTTON1")
-          return <li className="line-short" >
-            <Button className="mx-auto" onClick={() => (window.location.href = "https://www.walkingwise.com/pricing-youth-curriculum")}>
-              ENROLL Today!
-            </Button>
-         </li>;
-
-          else if (feature === "BUTTON2")
-          return <li className="line-short"   >
-            <Button className="mx-auto"  onClick={() => (window.location.href = "https://walking-wise-assets.s3.us-east-1.amazonaws.com/Learning+Journey+Walking+Wise.pdf")}>
-          Teaching Track
-          </Button>
-         </li>;
-
-          else if (feature === " ")
-          return <li className="line-short" >&nbsp;</li>;
 
 
 
-          else
-          return <li key={i} className="text-xl sm:text-2xl md:text-3xl">{feature}</li>;
-
-         })}
-         
-         
-
-        </ul>
-       </div>
-
-       
-      </div>
-     ))}
-    </div>
-        
-       </div></div> 
-
-
-
-
-
-
-
-
-
-
+ 
 
 
 
