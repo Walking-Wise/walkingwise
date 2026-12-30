@@ -375,7 +375,7 @@ const SchoolDistrictPrograms = () => {
      
      items-center
      justify-start
-     roboto_8d2838e4-module__oXDxdq__className mx-auto" style="{margin3}">Teaching Track</button>
+     roboto_8d2838e4-module__oXDxdq__className mx-auto" style={margin3}>Teaching Track</button>
   
   
 
