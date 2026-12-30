@@ -25,7 +25,7 @@ import Section from "../ui/Section/Section";
   };
   const bluetext = { color: '#68d2df', paddingLeft: '3vw !important',fontFamily: 'Bebas Neue'};
   const centerbutton = { textAlign: 'center' as const };
-
+  const margin3={marginLeft:'3vw !important'};
 const cardDataTop = [
   {
     title: "",
@@ -287,7 +287,7 @@ const SchoolDistrictPrograms = () => {
      <li className="line-short">&nbsp;</li>
 
     </ul>
-     <h1 className="text-2xl sm:text-3xl md:text-4xl text-[#303030]">Recommended Implementation</h1>
+     <h1 className="text-2xl sm:text-3xl md:text-4xl text-[#303030] mt-2">Recommended Implementation</h1>
 
     <ul className="list-disc pl-6 space-y-4 mt-3">
     <li className="text-xl sm:text-2xl md:text-3xl">Begin with staff and parent education to establish shared understanding and support. </li>
@@ -372,10 +372,10 @@ const SchoolDistrictPrograms = () => {
      transition-colors 
      md:text-lg 
      whitespace-nowrap 
-     flex
+     
      items-center
-     justify-center
-     roboto_8d2838e4-module__oXDxdq__className mx-auto">Teaching Track</button>
+     justify-start
+     roboto_8d2838e4-module__oXDxdq__className mx-auto" style="{margin3}">Teaching Track</button>
   
   
 
